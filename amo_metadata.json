@@ -1,0 +1,11 @@
+{
+  "summary": {
+    "en-US": "Summarize the uptime of all monitors on any uptime kuma instance."
+  },
+  "categories": [
+    "other"
+  ],
+  "version": {
+    "license": "GPL-3.0-only"
+  }
+}
